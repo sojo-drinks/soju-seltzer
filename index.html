@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sojø · sparkling soju</title>
+  <meta name="description" content="sojø sparkling soju. peach, green grape, yuzu &amp; lime. 5% vol · 250 ml. good spirits. shared moments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Age gate: alcohol, NL rule is 18+ (NIX18). -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <p class="logo">sojø</p>
+      <h2 id="gate-title">are you 18 or older?</h2>
+      <div class="gate-actions">
+        <button type="button" id="gate-yes">yes, i'm 18+</button>
+        <button type="button" id="gate-no" class="ghost">no</button>
+      </div>
+      <p class="gate-note" id="gate-msg">geen 18, geen alcohol. nix18.</p>
+    </div>
+  </div>
+
+  <header class="nav">
+    <a href="#" class="logo">sojø</a>
+    <nav>
+      <a href="#flavours">flavours</a>
+      <a href="#quiz">aura quiz</a>
+      <a href="#about">about</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero aura aura-all">
+      <p class="eyebrow">sparkling soju · 5% vol · 250 ml</p>
+      <h1>sojø</h1>
+      <p class="tagline">good spirits. shared moments.</p>
+    </section>
+
+    <section id="flavours" class="flavours">
+      <article class="can aura aura-peach">
+        <p class="can-logo">sojø</p><p class="can-sub">sparkling soju</p>
+        <div class="can-foot"><h3>peach</h3><p>복숭아</p><small>5% vol · 250 ml</small></div>
+      </article>
+      <article class="can aura aura-grape">
+        <p class="can-logo">sojø</p><p class="can-sub">sparkling soju</p>
+        <div class="can-foot"><h3>green grape</h3><p>청포도</p><small>5% vol · 250 ml</small></div>
+      </article>
+      <article class="can aura aura-yuzu">
+        <p class="can-logo">sojø</p><p class="can-sub">sparkling soju</p>
+        <div class="can-foot"><h3>yuzu &amp; lime</h3><p>유자 &amp; 라임</p><small>5% vol · 250 ml</small></div>
+      </article>
+    </section>
+
+    <section id="quiz" class="quiz">
+      <h2>what's your aura tonight?</h2>
+      <div class="quiz-options">
+        <button type="button" data-aura="peach">slow dinner, good people</button>
+        <button type="button" data-aura="grape">loud table, ice cold</button>
+        <button type="button" data-aura="yuzu">golden hour, outside</button>
+      </div>
+      <p class="quiz-result" id="quiz-result" aria-live="polite"></p>
+    </section>
+
+    <section id="about" class="about">
+      <p>every flavour has its own aura: two soft clouds of colour that melt into each other, like the mood of an evening. calm, fresh, and made for sharing.</p>
+      <p class="tags">#sojø #auracheck #socialjoy</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>sojø · sparkling soju · nl</p>
+    <p>geniet, maar drink met mate. nix18.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
