@@ -29,6 +29,7 @@ Open `index.html` in a browser, or run `python -m http.server 8000` and go to ht
 
 ## Legal to-do before selling (Netherlands)
 - Alcohol: 18+ age check on site and at delivery (NIX18).
+- Ads: every alcohol ad aimed at the Netherlands (site, videos, socials) must show the official NIX18 logo (Reclamecode voor Alcoholhoudende Dranken, art. 32). The site and videos show a plain "NIX18" text badge for now: swap in the official logo, sized with the NIX18 calculator, before any paid ads.
 - Excise duty (accijns) registration with the Belastingdienst.
 - Online alcohol sales: check Alcoholwet rules for distance selling and delivery.
 - KvK registration of the company.
