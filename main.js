@@ -1,8 +1,13 @@
 // Age gate: remembered on this device only (localStorage), no tracking.
+// Storage can be blocked (private mode, in-app browsers): never let that break the page.
+const remember = {
+  get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
+  set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* not remembered, still works */ } },
+};
 const gate = document.getElementById("gate");
-if (localStorage.getItem("sojo-18") === "yes") gate.hidden = true;
+if (remember.get("sojo-18") === "yes") gate.hidden = true;
 document.getElementById("gate-yes").addEventListener("click", () => {
-  localStorage.setItem("sojo-18", "yes");
+  remember.set("sojo-18", "yes");
   gate.hidden = true;
 });
 document.getElementById("gate-no").addEventListener("click", () => {
