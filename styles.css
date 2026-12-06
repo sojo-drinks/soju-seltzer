@@ -146,7 +146,7 @@ footer { padding: 40px 6vw; display: flex; justify-content: space-between; flex-
 .hp { position: absolute; left: -9999px; }
 @media (max-width: 640px) { .nav nav a:not(.nav-cta) { display: none; } }
 
-/* Teaser film (square, Dutch, no sound) */
+/* Teaser film (square, no sound) */
 .film { padding: 10vh 10vw 0; display: grid; justify-items: center; gap: 16px; text-align: center; }
 .film-video {
   width: min(560px, 100%); height: auto; aspect-ratio: 1; border-radius: var(--radius);
