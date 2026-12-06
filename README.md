@@ -5,12 +5,23 @@ Sparkling soju (5% vol, 250 ml): peach, green grape, yuzu & lime. Good spirits. 
 ## What's here
 - `index.html`, `styles.css`, `main.js`: the website (plain HTML/CSS/JS, no build step).
 - `brand/aura.md`: the brand rules (direction 10 "aura").
+- `functions/api/waitlist.js`: stores waitlist sign-ups (Cloudflare Pages function).
+- `privacy.html`: privacy note for the waitlist.
 
 ## How we work (both founders)
 1. Never work on `main` directly. Make a branch: `git checkout -b my-change`.
 2. Push the branch and open a pull request on GitHub.
 3. Vercel posts a preview link on the pull request. Check it.
 4. The other founder reviews and merges. Merging to `main` puts it live.
+
+## Waitlist (Cloudflare)
+Sign-ups go to `functions/api/waitlist.js`, which saves them in Cloudflare KV. Switch it on once:
+1. Cloudflare dashboard → Storage & Databases → KV → Create namespace, name it `sojo-waitlist`.
+2. Workers & Pages → the sojo project → Settings → Bindings → Add → KV namespace.
+   Variable name `WAITLIST`, namespace `sojo-waitlist`. Save, then redeploy.
+3. See sign-ups: KV → `sojo-waitlist` → each entry is `signup:<email>`.
+
+Until step 2 is done the form shows "the waitlist is not switched on yet."
 
 ## Run it locally
 Open `index.html` in a browser, or run `python -m http.server 8000` and go to http://localhost:8000.

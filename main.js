@@ -23,3 +23,43 @@ document.querySelectorAll("[data-aura]").forEach((btn) => {
     out.textContent = results[btn.dataset.aura];
   });
 });
+
+// Waitlist form -> /api/waitlist (Cloudflare Pages function)
+const form = document.getElementById("waitlist-form");
+const msg = document.getElementById("form-msg");
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const f = new FormData(form);
+  const body = {
+    email: f.get("email"),
+    flavour: f.get("flavour"),
+    website: f.get("website"),
+    adult: f.get("adult") === "on",
+    consent: f.get("consent") === "on",
+  };
+  if (!body.adult || !body.consent) {
+    msg.textContent = "tick both boxes first.";
+    return;
+  }
+  const btn = form.querySelector("button");
+  btn.disabled = true;
+  msg.textContent = "one sec…";
+  try {
+    const res = await fetch("/api/waitlist", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    const out = await res.json().catch(() => ({}));
+    if (out.ok) {
+      msg.textContent = out.already ? "you're already on the list. see you in may." : "you're in. see you in may. 건배!";
+      form.reset();
+    } else {
+      msg.textContent = (out.error || "something went wrong. try again.").toLowerCase();
+    }
+  } catch {
+    msg.textContent = "no connection. try again.";
+  } finally {
+    btn.disabled = false;
+  }
+});

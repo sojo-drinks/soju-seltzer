@@ -29,7 +29,7 @@
     <nav>
       <a href="#flavours">flavours</a>
       <a href="#quiz">aura quiz</a>
-      <a href="#about">about</a>
+      <a href="#waitlist" class="nav-cta">join the waitlist</a>
     </nav>
   </header>
 
@@ -38,6 +38,8 @@
       <p class="eyebrow">sparkling soju · 5% vol · 250 ml</p>
       <h1>sojø</h1>
       <p class="tagline">good spirits. shared moments.</p>
+      <p class="launch">launching may 2027 · made in breda</p>
+      <a href="#waitlist" class="hero-cta">join the waitlist</a>
     </section>
 
     <section id="flavours" class="flavours">
@@ -65,6 +67,31 @@
       <p class="quiz-result" id="quiz-result" aria-live="polite"></p>
     </section>
 
+    <section id="waitlist" class="waitlist aura aura-all">
+      <h2>be first to taste it.</h2>
+      <p class="waitlist-sub">join the waitlist. you get first dibs on the founders box (12 cans + stickers) and a launch-night invite.</p>
+      <form id="waitlist-form" novalidate>
+        <label class="field">
+          <span>your email</span>
+          <input type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label class="field">
+          <span>your aura</span>
+          <select name="flavour">
+            <option value="all">all three</option>
+            <option value="peach">peach</option>
+            <option value="grape">green grape</option>
+            <option value="yuzu">yuzu &amp; lime</option>
+          </select>
+        </label>
+        <label class="hp" aria-hidden="true">website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        <label class="check"><input type="checkbox" name="adult" required><span>i'm 18 or older</span></label>
+        <label class="check"><input type="checkbox" name="consent" required><span>sojø may email me about the launch. i can unsubscribe any time. <a href="privacy.html">privacy</a></span></label>
+        <button type="submit">count me in</button>
+        <p class="form-msg" id="form-msg" aria-live="polite"></p>
+      </form>
+    </section>
+
     <section id="about" class="about">
       <p>every flavour has its own aura: two soft clouds of colour that melt into each other, like the mood of an evening. calm, fresh, and made for sharing.</p>
       <p class="tags">#sojø #auracheck #socialjoy</p>
@@ -72,7 +99,7 @@
   </main>
 
   <footer>
-    <p>sojø · sparkling soju · nl</p>
+    <p>sojø · sparkling soju · breda, nl · <a href="privacy.html">privacy</a></p>
     <p>geniet, maar drink met mate. nix18.</p>
   </footer>
 
