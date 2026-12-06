@@ -7,11 +7,12 @@ Sparkling soju (5% vol, 250 ml): peach, green grape, yuzu & lime. Good spirits. 
 - `brand/aura.md`: the brand rules (direction 10 "aura").
 - `functions/api/waitlist.js`: stores waitlist sign-ups (Cloudflare Pages function).
 - `privacy.html`: privacy note for the waitlist.
+- `assets/sojo-film-nl.*`: the 20-second teaser under the hero (Dutch, square, no sound; MP4 first, WebM as backup, JPG poster).
 
 ## How we work (both founders)
 1. Never work on `main` directly. Make a branch: `git checkout -b my-change`.
 2. Push the branch and open a pull request on GitHub.
-3. Vercel posts a preview link on the pull request. Check it.
+3. Cloudflare Pages builds a preview link for the branch and shows it on the pull request. Check it.
 4. The other founder reviews and merges. Merging to `main` puts it live.
 
 ## Waitlist (Cloudflare)

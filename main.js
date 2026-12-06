@@ -68,3 +68,14 @@ form.addEventListener("submit", async (e) => {
     btn.disabled = false;
   }
 });
+
+// Teaser film: plays silently while on screen. With reduced motion (or if the
+// browser blocks autoplay) it keeps its controls and waits for a tap.
+const film = document.querySelector(".film-video");
+if (film && !matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+  film.controls = false;
+  new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) film.play().catch(() => { film.controls = true; });
+    else film.pause();
+  }, { threshold: 0.4 }).observe(film);
+}
