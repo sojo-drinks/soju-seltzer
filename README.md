@@ -15,10 +15,17 @@ Sparkling soju (5% vol, 250 ml): peach, green grape, yuzu & lime. Good spirits. 
 3. Cloudflare Pages builds a preview link for the branch and shows it on the pull request. Check it.
 4. The other founder reviews and merges. Merging to `main` puts it live.
 
+## Website on Cloudflare Pages (once)
+1. Cloudflare dashboard → Workers & Pages → Create application → Pages → Import an existing Git repository → GitHub.
+   If `sojo-drinks` is not in the list: Add GitHub account → sojo-drinks → Install & Authorize.
+2. Pick the `sojo` repo → Begin setup. Project name `sojo-drinks`, production branch `main`,
+   framework preset None, build command `exit 0`, build output directory `/`. Save and Deploy.
+3. The site is then live at https://sojo-drinks.pages.dev. Every merge to `main` updates it.
+
 ## Waitlist (Cloudflare)
 Sign-ups go to `functions/api/waitlist.js`, which saves them in Cloudflare KV. Switch it on once:
 1. Cloudflare dashboard → Storage & Databases → KV → Create namespace, name it `sojo-waitlist`.
-2. Workers & Pages → the sojo project → Settings → Bindings → Add → KV namespace.
+2. Workers & Pages → the sojo-drinks project → Settings → Bindings → Add → KV namespace.
    Variable name `WAITLIST`, namespace `sojo-waitlist`. Save, then redeploy.
 3. See sign-ups: KV → `sojo-waitlist` → each entry is `signup:<email>`.
 
