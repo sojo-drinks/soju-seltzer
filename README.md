@@ -19,8 +19,9 @@ Official email: sojoseltzer@gmail.com. It is on the site (footer and privacy pag
 
 ## Website on Cloudflare Pages (once)
 1. Cloudflare dashboard → Workers & Pages → Create application → Pages → Import an existing Git repository → GitHub.
-   If `sojo-drinks` is not in the list: Add GitHub account → sojo-drinks → Install & Authorize.
-2. Pick the `sojo` repo → Begin setup. Project name `sojo-drinks`, production branch `main`,
+   If `janheind` is not in the list: Add GitHub account → janheind → Install & Authorize.
+   Jan-Hein does this step: the repo is on his GitHub account.
+2. Pick the `soju-seltzer` repo → Begin setup. Project name `sojo-drinks`, production branch `main`,
    framework preset None, build command `exit 0`, build output directory `/`. Save and Deploy.
 3. The site is then live at https://sojo-drinks.pages.dev. Every merge to `main` updates it.
 
