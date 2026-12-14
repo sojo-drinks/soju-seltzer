@@ -2,6 +2,8 @@
 
 Sparkling soju (5% vol, 250 ml): peach, green grape, yuzu & lime. Good spirits. Shared moments.
 
+Official email: sojoseltzer@gmail.com. It is on the site (footer and privacy page). Use it for company accounts (Cloudflare, suppliers, KvK, STIVA).
+
 ## What's here
 - `index.html`, `styles.css`, `main.js`: the website (plain HTML/CSS/JS, no build step).
 - `brand/aura.md`: the brand rules (direction 10 "aura").

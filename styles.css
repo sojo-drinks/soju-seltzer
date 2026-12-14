@@ -139,7 +139,7 @@ footer { padding: 40px 6vw; display: flex; justify-content: space-between; flex-
 .field input:focus, .field select:focus { outline: 3px solid var(--peach); outline-offset: 2px; }
 .check { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; font-weight: 500; line-height: 1.4; }
 .check input { width: 18px; height: 18px; margin-top: 1px; accent-color: var(--ink); flex: none; }
-.check a, footer a { text-decoration: underline; }
+.check a, footer a, .privacy a { text-decoration: underline; }
 #waitlist-form button { margin-top: 4px; }
 #waitlist-form button[disabled] { opacity: .6; cursor: wait; }
 .form-msg { min-height: 1.4em; font-size: 15px; text-align: center; }
